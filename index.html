@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>โปรแกรมคำนวณค่า BMI</h1>
+
+        <p class="student">
+            ชื่อ: นาย ชินกฤต โวทาน<br>
+            รหัสนักศึกษา: 6704053612431
+        </p>
+
+        <label>น้ำหนัก (กิโลกรัม)</label>
+        <input type="number" id="weight" min="1">
+
+        <label>ส่วนสูง (เซนติเมตร)</label>
+        <input type="number" id="height" min="1">
+
+        <button onclick="calculateBMI()">คำนวณ BMI</button>
+
+        <h2 id="result"></h2>
+        <p id="status"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
